@@ -70,9 +70,11 @@ const closeMobileMenu = () => {
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(29, 110, 166, 0.1);
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 100;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   transition: all 0.3s ease;
   width: 100%;
 }

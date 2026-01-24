@@ -27,16 +27,37 @@ body {
   line-height: 1.6;
   color: #333;
   overflow-x: hidden;
+  max-width: 100vw;
+}
+
+html {
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
 #app {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
 main {
   flex: 1;
+  padding-top: 80px;
+}
+
+@media (max-width: 426px) {
+  main {
+    padding-top: 70px;
+  }
+}
+
+@media (max-width: 320px) {
+  main {
+    padding-top: 65px;
+  }
 }
 
 /* Global animations */

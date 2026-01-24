@@ -380,6 +380,17 @@ const viewProduct = (productId) => {
 </script>
 
 <style scoped>
+/* Prevent horizontal overflow globally */
+* {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.home {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
@@ -463,6 +474,8 @@ const viewProduct = (productId) => {
   color: white;
   overflow: hidden;
   padding: 2% 5%;
+  max-width: 100vw;
+  box-sizing: border-box;
 }
 
 .hero-background {
@@ -518,8 +531,10 @@ const viewProduct = (productId) => {
   gap: 4rem;
   align-items: center;
   width: 100%;
+  max-width: 100%;
   position: relative;
   z-index: 2;
+  box-sizing: border-box;
 }
 
 .hero-text {
@@ -1138,6 +1153,8 @@ const viewProduct = (productId) => {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 2rem;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .feature-card {
@@ -1278,6 +1295,8 @@ const viewProduct = (productId) => {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 2rem;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .product-card {
@@ -1728,11 +1747,14 @@ const viewProduct = (productId) => {
 @media (max-width: 426px) {
   .hero {
     padding: 3rem 1rem;
+    max-width: 100vw;
+    overflow-x: hidden;
   }
   
   .hero-content {
     grid-template-columns: 1fr;
     gap: 2rem;
+    max-width: 100%;
   }
   
   .hero-visual {
@@ -1741,6 +1763,8 @@ const viewProduct = (productId) => {
   
   .hero-title {
     font-size: 1.6rem;
+    word-wrap: break-word;
+    hyphens: auto;
   }
   
   .hero-subtitle {
@@ -1751,6 +1775,7 @@ const viewProduct = (productId) => {
     flex-direction: row;
     align-items: center;
     gap: 0.6rem;
+    flex-wrap: wrap;
   }
   
   .btn-primary,
@@ -1758,6 +1783,8 @@ const viewProduct = (productId) => {
     padding: 0.4rem 0.8rem;
     font-size: 0.75rem;
     min-width: 100px;
+    flex: 1;
+    max-width: calc(50% - 0.3rem);
   }
   
   .btn-icon {
@@ -1773,25 +1800,31 @@ const viewProduct = (productId) => {
   .products-section,
   .about-section {
     padding: 2.5rem 1rem;
+    max-width: 100vw;
+    overflow-x: hidden;
   }
   
   .section-title {
     font-size: 1.6rem;
+    word-wrap: break-word;
   }
   
   .features-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
+    max-width: 100%;
   }
   
   .feature-card,
   .stat-card {
     padding: 1.2rem 0.8rem;
+    max-width: 100%;
   }
   
   .products-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
+    max-width: 100%;
   }
   
   .product-image {
@@ -1805,6 +1838,7 @@ const viewProduct = (productId) => {
   
   .product-info h3 {
     font-size: 1rem;
+    word-wrap: break-word;
   }
   
   .view-icon {
@@ -1820,14 +1854,17 @@ const viewProduct = (productId) => {
   .about-stats {
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
+    max-width: 100%;
   }
   
   .cta-content {
     padding: 2rem 1rem;
+    max-width: 100%;
   }
   
   .cta-content h2 {
     font-size: 1.6rem;
+    word-wrap: break-word;
   }
   
   .cta-content p {
