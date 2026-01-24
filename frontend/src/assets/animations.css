@@ -1,0 +1,246 @@
+/* Global Micro Animations */
+
+/* Prevent zoom on touch devices */
+* {
+  touch-action: manipulation;
+}
+
+/* Base animation states - Elements visible by default, animations as enhancement */
+.animate-on-scroll,
+.section-header,
+.feature-card,
+.product-card,
+.stat-card,
+.info-card,
+.timeline-item,
+.about-card,
+.contact-form,
+.privacy-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-child {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Animated in states */
+.animate-on-scroll.animate-in,
+.section-header.animate-in,
+.feature-card.animate-in,
+.product-card.animate-in,
+.stat-card.animate-in,
+.info-card.animate-in,
+.timeline-item.animate-in,
+.about-card.animate-in,
+.contact-form.animate-in,
+.privacy-section.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-child.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover micro animations */
+.micro-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.micro-hover:hover {
+  transform: translateY(-5px);
+}
+
+/* Button micro animations */
+.btn-micro {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.btn-micro::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-micro:hover::before {
+  left: 100%;
+}
+
+.btn-micro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Card micro animations */
+.card-micro {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.card-micro::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(29, 110, 166, 0.05), rgba(215, 120, 56, 0.05));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.card-micro:hover::after {
+  opacity: 1;
+}
+
+.card-micro:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Icon micro animations */
+.icon-micro {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.icon-micro:hover {
+  transform: scale(1.1) rotate(5deg);
+  color: #d77838;
+}
+
+/* Text micro animations */
+.text-micro {
+  transition: all 0.3s ease;
+}
+
+.text-micro:hover {
+  color: #1d6ea6;
+  transform: translateX(5px);
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.pulse-micro {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.bounce-micro {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* Fade slide variants - Visible by default */
+.fade-slide-left {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-slide-left.animate-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-slide-right {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-slide-right.animate-in {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-slide-up {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-slide-up.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scale animations - Visible by default */
+.scale-in {
+  opacity: 1;
+  transform: scale(1);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scale-in.animate-in {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Rotate animations - Visible by default */
+.rotate-in {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.rotate-in.animate-in {
+  opacity: 1;
+  transform: rotate(0deg) scale(1);
+}
+
+/* Stagger delays for multiple elements */
+.stagger-1 { transition-delay: 0.1s; }
+.stagger-2 { transition-delay: 0.2s; }
+.stagger-3 { transition-delay: 0.3s; }
+.stagger-4 { transition-delay: 0.4s; }
+.stagger-5 { transition-delay: 0.5s; }
+.stagger-6 { transition-delay: 0.6s; }
+
+/* Loading shimmer effect */
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.shimmer-micro {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200px 100%;
+  animation: shimmer 1.5s infinite;
+}
