@@ -231,38 +231,121 @@ const textContent = ref([
 
 const currentText = ref(textContent.value[0])
 
-// Actual products with real images - Show only 2 on mobile
+// Actual products with real images - Show only 3 on home page
 const products = ref([
   {
     id: 1,
-    name: 'Deep Freezers',
+    name: 'Heat Exchangers',
     image: '/Deep-Freezer.png',
-    shortDescription: 'Industrial-grade deep freezers for long-term storage',
-    price: 'Starting from ₹25,000'
-  },
-  {
-    id: 2,
-    name: 'Display Chillers',
-    image: '/display-case.png',
-    shortDescription: 'Perfect for retail display with LED lighting',
+    shortDescription: 'Efficient heat transfer solutions for industrial applications',
     price: 'Starting from ₹35,000'
   },
   {
+    id: 2,
+    name: 'Water Coolers',
+    image: '/display-case.png',
+    shortDescription: 'High-performance water cooling systems',
+    price: 'Starting from ₹25,000'
+  },
+  {
     id: 3,
+    name: 'Condensing Coils',
+    image: '/Deep-Freezer.png',
+    shortDescription: 'Premium quality condensing coils for optimal cooling',
+    price: 'Starting from ₹20,000'
+  },
+  {
+    id: 4,
+    name: 'Ice Cream Candy Plant',
+    image: '/display-case.png',
+    shortDescription: 'Complete ice cream production solutions',
+    price: 'Starting from ₹2,50,000'
+  },
+  {
+    id: 5,
+    name: 'Chiller Freezer',
+    image: '/Deep-Freezer.png',
+    shortDescription: 'Industrial-grade chiller freezer systems',
+    price: 'Starting from ₹45,000'
+  },
+  {
+    id: 6,
+    name: 'SS Storage Tank',
+    image: '/display-case.png',
+    shortDescription: 'Stainless steel storage tanks for various applications',
+    price: 'Starting from ₹40,000'
+  },
+  {
+    id: 7,
+    name: 'Air Handling Units',
+    image: '/Deep-Freezer.png',
+    shortDescription: 'Complete air handling solutions',
+    price: 'Starting from ₹55,000'
+  },
+  {
+    id: 8,
+    name: 'Water Chiller',
+    image: '/display-case.png',
+    shortDescription: 'Reliable water chilling systems',
+    price: 'Starting from ₹50,000'
+  },
+  {
+    id: 9,
+    name: 'Air Cooled Chillers',
+    image: '/Deep-Freezer.png',
+    shortDescription: 'Efficient air-cooled chiller systems',
+    price: 'Starting from ₹60,000'
+  },
+  {
+    id: 10,
+    name: 'Water Cooled Chillers',
+    image: '/display-case.png',
+    shortDescription: 'High-capacity water-cooled chillers',
+    price: 'Starting from ₹65,000'
+  },
+  {
+    id: 11,
     name: 'Cold Storage Rooms',
     image: '/Deep-Freezer.png',
     shortDescription: 'Custom cold storage solutions for businesses',
     price: 'Starting from ₹1,50,000'
+  },
+  {
+    id: 12,
+    name: 'Cooling Tower',
+    image: '/display-case.png',
+    shortDescription: 'Industrial cooling tower systems',
+    price: 'Starting from ₹75,000'
+  },
+  {
+    id: 13,
+    name: 'Refrigerated Vans',
+    image: '/Deep-Freezer.png',
+    shortDescription: 'Mobile refrigeration solutions',
+    price: 'Starting from ₹3,50,000'
+  },
+  {
+    id: 14,
+    name: 'Cold Storage System',
+    image: '/display-case.png',
+    shortDescription: 'Complete cold storage system solutions',
+    price: 'Starting from ₹2,00,000'
+  },
+  {
+    id: 15,
+    name: 'Chillers',
+    image: '/Deep-Freezer.png',
+    shortDescription: 'Versatile chiller systems for all needs',
+    price: 'Starting from ₹45,000'
   }
 ])
 
-// Products to display based on screen size
+// Products to display - show 3 on desktop, 2 on mobile/tablet (≤768px)
 const displayProducts = computed(() => {
-  // On tablet (≤768px), show only 2 products
   if (window.innerWidth <= 768) {
     return products.value.slice(0, 2)
   }
-  return products.value
+  return products.value.slice(0, 3)
 })
 
 const features = ref([

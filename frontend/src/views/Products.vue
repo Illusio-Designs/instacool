@@ -85,18 +85,78 @@ showLoader(1500)
 const products = ref([
   {
     id: 1,
-    name: 'Deep Freezers',
+    name: 'Heat Exchangers',
     image: '/Deep-Freezer.png'
   },
   {
     id: 2,
-    name: 'Display Chillers',
+    name: 'Water Coolers',
     image: '/display-case.png'
   },
   {
     id: 3,
+    name: 'Condensing Coils',
+    image: '/Deep-Freezer.png'
+  },
+  {
+    id: 4,
+    name: 'Ice Cream Candy Plant',
+    image: '/display-case.png'
+  },
+  {
+    id: 5,
+    name: 'Chiller Freezer',
+    image: '/Deep-Freezer.png'
+  },
+  {
+    id: 6,
+    name: 'SS Storage Tank',
+    image: '/display-case.png'
+  },
+  {
+    id: 7,
+    name: 'Air Handling Units',
+    image: '/Deep-Freezer.png'
+  },
+  {
+    id: 8,
+    name: 'Water Chiller',
+    image: '/display-case.png'
+  },
+  {
+    id: 9,
+    name: 'Air Cooled Chillers',
+    image: '/Deep-Freezer.png'
+  },
+  {
+    id: 10,
+    name: 'Water Cooled Chillers',
+    image: '/display-case.png'
+  },
+  {
+    id: 11,
     name: 'Cold Storage Rooms',
-    image: '/Deep-Freezer.png' // Using same image for now
+    image: '/Deep-Freezer.png'
+  },
+  {
+    id: 12,
+    name: 'Cooling Tower',
+    image: '/display-case.png'
+  },
+  {
+    id: 13,
+    name: 'Refrigerated Vans',
+    image: '/Deep-Freezer.png'
+  },
+  {
+    id: 14,
+    name: 'Cold Storage System',
+    image: '/display-case.png'
+  },
+  {
+    id: 15,
+    name: 'Chillers',
+    image: '/Deep-Freezer.png'
   }
 ])
 
